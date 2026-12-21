@@ -9,7 +9,7 @@ description = "Leakage-aware multi-horizon CO forecasting with PyTorch Forecasti
 readme = "README.md"
 requires-python = ">=3.11,<3.13"
 dependencies = [
-  "lightning==2.5.5",
+  "lightning==2.6.6",
   "matplotlib==3.10.7",
   "numpy==2.2.6",
   "pandas==2.3.3",
